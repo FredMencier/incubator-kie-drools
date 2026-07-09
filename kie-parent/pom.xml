@@ -86,10 +86,10 @@
     <version.black.ninia>4.2.0</version.black.ninia>
     <version.build.helper.maven.plugin>3.4.0</version.build.helper.maven.plugin>
     <version.ch.obermuhlner>2.0.1</version.ch.obermuhlner>
-    <version.ch.qos.logback>1.5.34</version.ch.qos.logback>
+    <version.ch.qos.logback>1.5.35</version.ch.qos.logback>
     <version.com.fasterxml.jackson>2.21.2</version.com.fasterxml.jackson>
     <version.com.fasterxml.jackson.annotations>2.21</version.com.fasterxml.jackson.annotations>
-    <version.com.fasterxml.jackson.databind>2.21.2</version.com.fasterxml.jackson.databind>
+    <version.com.fasterxml.jackson.databind>2.22.0</version.com.fasterxml.jackson.databind>
     <version.com.fasterxml.jackson.datatype>2.21.2</version.com.fasterxml.jackson.datatype>
     <version.com.github.docker-java>3.7.1</version.com.github.docker-java><!-- align with testcontainers ABI; Quarkus BOM pins older docker-java missing ImageHistoryCmd -->
     <version.com.github.eirslett>1.15.1</version.com.github.eirslett>
@@ -112,7 +112,7 @@
     <version.com.miglayout>3.7.4</version.com.miglayout>
     <version.com.networknt>1.0.86</version.com.networknt>
     <version.com.networknt.json-schema-validator>1.0.86</version.com.networknt.json-schema-validator>
-    <version.com.ongres.scram>3.2</version.com.ongres.scram>
+    <version.com.ongres.scram>3.3</version.com.ongres.scram>
     <version.com.squareup.okhttp3>4.12.0</version.com.squareup.okhttp3>
     <version.com.sun.activation>2.0.2</version.com.sun.activation>
     <version.com.sun.xml.bind>4.0.5</version.com.sun.xml.bind>
@@ -144,7 +144,7 @@
     <version.io.fabric8>7.3.1</version.io.fabric8>
     <version.io.fabric8.kubernetes-client>7.3.1</version.io.fabric8.kubernetes-client>
     <version.io.grpc>1.76.0</version.io.grpc>
-    <version.io.micrometer>1.16.4</version.io.micrometer>
+    <version.io.micrometer>1.16.6</version.io.micrometer>
     <version.io.netty>4.1.135.Final</version.io.netty>
     <version.io.opentelemetry>1.0.0-alpha</version.io.opentelemetry>
     <version.io.rest-assured>5.5.6</version.io.rest-assured>
@@ -822,6 +822,12 @@
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-codec</artifactId>
+        <version>${version.io.netty}</version>
+      </dependency>
+      <!-- Netty codec-compression - explicitly managed to fix CVE -->
+      <dependency>
+        <groupId>io.netty</groupId>
+        <artifactId>netty-codec-compression</artifactId>
         <version>${version.io.netty}</version>
       </dependency>
       <dependency>
